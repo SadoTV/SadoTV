@@ -14,9 +14,8 @@ In SadoTV: *Add playlist → M3U URL →* paste the address above *→ Add this 
 | Amazon IVS Live Test | Live · Test channels | Amazon Interactive Video Service public test stream | Public test stream |
 | Unified Streaming Live | Live · Test channels | Unified Streaming public live demo | Public demo stream |
 | Unified Streaming Live 2 | Live · Test channels | Unified Streaming public live demo (SCTE-35) | Public demo stream |
-| Google Shaka Live Test | Live · Test channels | Google Shaka Player public live test asset | Public test stream |
 | Apple HLS Sample 16:9 | On demand · HLS samples | Apple HTTP Live Streaming examples | Public developer sample |
-| Apple HLS Sample HEVC 4K | On demand · HLS samples | Apple HTTP Live Streaming examples (HEVC, up to 2160p) | Public developer sample |
+| Apple HLS Sample 1080p | On demand · HLS samples | Apple HTTP Live Streaming examples (fMP4, 1080p60) | Public developer sample |
 | Amazon CloudFront HLS Sample | On demand · HLS samples | AWS-hosted copy of the Apple advanced HLS example | Public developer sample |
 | Big Buck Bunny · HLS | On demand · HLS samples | Mux public test streams · Blender Foundation film | CC BY 3.0 · Blender Foundation |
 | Tears of Steel · HLS | On demand · HLS samples | Unified Streaming demo · Blender Foundation film | CC BY 3.0 · Blender Foundation |
